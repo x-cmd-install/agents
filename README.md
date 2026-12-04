@@ -14,14 +14,14 @@ x install agents
 
 ## Code insight
 
-Total: **626,487** lines of code across **2603** files in the top 5 languages.
+Total: **650,767** lines of code across **2636** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 510,643 | 84,446 | 53,236 | 2104 |
-| Tsx | 71,143 | 3,541 | 5,680 | 192 |
-| Yaml | 26,116 | 54 | 1,754 | 6 |
-| Json | 10,678 | 0 | 5 | 233 |
+| TypeScript | 525,403 | 89,154 | 53,549 | 2130 |
+| Tsx | 72,982 | 3,823 | 5,762 | 194 |
+| Yaml | 26,139 | 54 | 1,756 | 6 |
+| Json | 18,216 | 0 | 5 | 238 |
 | Css | 4,511 | 568 | 728 | 68 |
 
 ## Source
@@ -33,26 +33,26 @@ Total: **626,487** lines of code across **2603** files in the top 5 languages.
 ## Release
 
 - **Latest**: `agents@0.34.1` (2026-11-25)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 
 ## Popularity
 
-- **Stars**: 6,209 · **Forks**: 886 · **Open issues**: 965 · **Contributors**: 168
+- **Stars**: 6,220 · **Forks**: 889 · **Open issues**: 967 · **Contributors**: 168
 
 ## Totals (cumulative)
 
-- **Releases**: 428 · **Merged PRs**: 2084 · **Open PRs**: 50 · **Closed issues**: 801 · **Open issues**: 164 · **Commits**: 2446
+- **Releases**: 428 · **Merged PRs**: 2325 · **Open PRs**: 52 · **Closed issues**: 802 · **Open issues**: 165 · **Commits**: 2687
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 5 | 611 | 24 | 67 | 21 | 606 |
-| last60d | 2026-10-04 | 24 | 763 | 31 | 112 | 76 | 747 |
-| 90d | 2026-09-04 | 45 | 901 | 41 | 155 | 95 | 913 |
-| last180d | 2026-06-06 | 100 | 1121 | 49 | 315 | 129 | 1133 |
-| 360d | 2025-12-08 | 100 | 1649 | 50 | 603 | 162 | 1813 |
-| last720d | 2024-12-13 | 100 | 2084 | 50 | 801 | 164 | 2446 |
+| 30d | 2026-11-04 | 4 | 847 | 27 | 66 | 22 | 847 |
+| last60d | 2026-10-05 | 24 | 994 | 34 | 113 | 76 | 988 |
+| 90d | 2026-09-05 | 45 | 1142 | 44 | 156 | 96 | 1154 |
+| last180d | 2026-06-07 | 100 | 1359 | 51 | 316 | 130 | 1374 |
+| 360d | 2025-12-09 | 100 | 1887 | 52 | 603 | 163 | 2054 |
+| last720d | 2024-12-14 | 100 | 2325 | 52 | 802 | 165 | 2687 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for agents lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:26:29Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:07:41Z._
