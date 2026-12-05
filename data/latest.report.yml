@@ -2,126 +2,126 @@ about:
   description: "Build and deploy AI Agents on Cloudflare "
   license: MIT
   homepage: https://developers.cloudflare.com/agents/
-  head: 4b545f3
+  head: 010234f
   archived: false
-  latestVersion: "agents@0.34.1"
-  latestRelease: "agents@0.34.1"
+  latestVersion: "@cloudflare/ai-chat@0.12.4"
+  latestRelease: "@cloudflare/ai-chat@0.12.4"
   latestPrerelease: ""
-  collectedAt: 2026-12-04T03:07:23Z
+  collectedAt: 2026-12-05T09:29:28Z
 timeline:
   created: 2025-01-29
   lastCommit: 2026-12-04
-  lastVersion: 2026-11-25
-  lastRelease: 2026-11-25
+  lastVersion: 2026-12-04
+  lastRelease: 2026-12-04
   lastPrerelease: 
 popularity:
-  star: 6220
-  watcher: 32
-  fork: 889
-  release: 428
+  star: 6232
+  watcher: 33
+  fork: 893
+  release: 433
   contributor: 168
-  pullRequest: 2820
-  issue: 967
+  pullRequest: 2885
+  issue: 985
 language:
-  TypeScript: 21664594
+  TypeScript: 22052997
   TLA: 77075
-  JavaScript: 39215
+  JavaScript: 36129
   CSS: 34139
   Astro: 10908
   Dockerfile: 5576
   Shell: 4385
   HTML: 3773
-totalBytes: 21839665
+totalBytes: 22224982
 recent:
   last30d:
-    since: 2026-11-04
-    release: 4
-    mergedPR: 847
-    openPR: 27
-    closedIssue: 66
-    openIssue: 22
-    commit: 847
+    since: 2026-11-05
+    release: 9
+    mergedPR: 916
+    openPR: 16
+    closedIssue: 65
+    openIssue: 34
+    commit: 918
   last60d:
-    since: 2026-10-05
-    release: 24
-    mergedPR: 994
-    openPR: 34
-    closedIssue: 113
-    openIssue: 76
-    commit: 988
+    since: 2026-10-06
+    release: 29
+    mergedPR: 1055
+    openPR: 23
+    closedIssue: 118
+    openIssue: 85
+    commit: 1059
   last90d:
-    since: 2026-09-05
-    release: 45
-    mergedPR: 1142
-    openPR: 44
-    closedIssue: 156
-    openIssue: 96
-    commit: 1154
+    since: 2026-09-06
+    release: 50
+    mergedPR: 1213
+    openPR: 34
+    closedIssue: 162
+    openIssue: 107
+    commit: 1225
   last180d:
-    since: 2026-06-07
+    since: 2026-06-08
     release: 100
-    mergedPR: 1359
-    openPR: 51
-    closedIssue: 316
-    openIssue: 130
-    commit: 1374
+    mergedPR: 1425
+    openPR: 41
+    closedIssue: 321
+    openIssue: 141
+    commit: 1445
   last360d:
-    since: 2025-12-09
+    since: 2025-12-10
     release: 100
-    mergedPR: 1887
-    openPR: 52
-    closedIssue: 603
-    openIssue: 163
-    commit: 2054
+    mergedPR: 1957
+    openPR: 42
+    closedIssue: 608
+    openIssue: 174
+    commit: 2125
   last720d:
-    since: 2024-12-14
+    since: 2024-12-15
     release: 100
-    mergedPR: 2325
-    openPR: 52
-    closedIssue: 802
-    openIssue: 165
-    commit: 2687
+    mergedPR: 2396
+    openPR: 42
+    closedIssue: 809
+    openIssue: 176
+    commit: 2758
 total:
-  release: 428
-  mergedPR: 2325
-  openPR: 52
-  closedIssue: 802
-  openIssue: 165
-  commit: 2687
+  release: 433
+  mergedPR: 2396
+  openPR: 42
+  closedIssue: 809
+  openIssue: 176
+  commit: 2758
 ---
 path: /home/runner/.x-repo/github.com/cloudflare/agents
-collectedAt: 2026-12-04T03:07:36Z
+collectedAt: 2026-12-05T09:29:40Z
 loc:
   TypeScript:
-    code: 525403
-    comments: 89154
-    blanks: 53549
-    files: 2130
+    code: 533355
+    comments: 90614
+    blanks: 53933
+    files: 2147
   Tsx:
-    code: 72982
-    comments: 3823
-    blanks: 5762
-    files: 194
+    code: 73385
+    comments: 3870
+    blanks: 5776
+    files: 195
   Yaml:
-    code: 26139
+    code: 26113
     comments: 54
-    blanks: 1756
+    blanks: 1755
     files: 6
   Json:
-    code: 18216
+    code: 22160
     comments: 0
     blanks: 5
-    files: 238
+    files: 239
   Css:
     code: 4511
     comments: 568
     blanks: 728
     files: 68
   JavaScript:
-    code: 1349
-    comments: 167
-    blanks: 78
-    files: 15
+    code: 1277
+    comments: 151
+    blanks: 74
+    files: 14
   Html:
     code: 1015
     comments: 4
@@ -169,8 +169,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 53773
-    blanks: 19233
+    comments: 53940
+    blanks: 19279
     files: 284
   Text:
     code: 0
@@ -178,11 +178,11 @@ loc:
     blanks: 160
     files: 15
 total:
-  code: 661807
-  comments: 149433
-  blanks: 82593
-  files: 3046
+  code: 674011
+  comments: 151092
+  blanks: 83032
+  files: 3064
 ---
 
 ---
-{"id":458594044,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDONxkjBM4bVZb8","tag_name":"agents@0.34.1","target_commitish":"main","name":"agents@0.34.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-25T20:07:36Z","updated_at":"2026-11-25T20:07:38Z","published_at":"2026-11-25T20:07:38Z","assets":[],"body":"### Patch Changes\n\n-   [#3171](https://github.com/cloudflare/agents/pull/3171) [`9448cd8`](https://github.com/cloudflare/agents/commit/9448cd82e974a16015a66dac8f820a42474c4672) Thanks [@ben-reitz](https://github.com/ben-reitz)! - Support Pi 1.6.1 (`~1.6.1`). Pi tools now park with `{ kind: \"sleep\", signals, until }` instead of `{ sleep: { ... } }`, and a signal's state is `{ kind: \"value\", value }` or `{ kind: \"expired\" }`; a tool that still returns the old shape compiles but ends with an empty result, so update parking tools when you upgrade. `agents/models/pi-ai` now matches pi-ai 1.6.1: a chat-completions stream that ends with `finish_reason: \"error\"` fails with an error the Pi harness retries under its retry settings, `rawStopReason` records the provider's reason (with OpenRouter's `native_finish_reason`), an OpenRouter `stop` with no output and a failing native reason is a retryable error, and `onResponse` sees every response, failures included. The `agents/models` SSE decoder reads large streamed events in linear time. See [pi-durable 1.6.1's changelog](https://github.com/earendil-works/pi/blob/v1.6.1/packages/durable/CHANGELOG.md#161---2026-11-25) and [Pi harness](https://developers.cloudflare.com/agents/harnesses/pi/#tools-that-wait).\n"}
+{"id":469389551,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDONxkjBM4b-lDv","tag_name":"@cloudflare/ai-chat@0.12.4","target_commitish":"main","name":"@cloudflare/ai-chat@0.12.4","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-04T16:02:09Z","updated_at":"2026-12-04T16:02:23Z","published_at":"2026-12-04T16:02:23Z","assets":[],"body":"### Patch Changes\n\n-   [#3988](https://github.com/cloudflare/agents/pull/3988) [`17862ac`](https://github.com/cloudflare/agents/commit/17862ac99e4d9a9c73d1b48adfca68ca655c46c9) Thanks [@mattzcarey](https://github.com/mattzcarey)! - `AIChatAgent` and `useAgentChat`. See [Upgrading from ai-chat 0.12](https://github.com/cloudflare/agents/blob/main/docs/agents/chat-agents.md#upgrading-from-cloudflareai-chat-012).\n\n    -   A turn cut off by a restart is recovered under its request id and ends once; a message queued behind it is answered afterwards.\n    -   Rate-limit, transient and overflow errors are retried without `classifyChatError`; `chatRecovery.stableTimeoutMs` is deprecated.\n    -   While a reply cut off mid-stream is continued, `this.messages` ends in a user message asking the model to carry on.\n    -   A message sent while a turn runs is stored when its own turn starts, so the transcript reads `U1, A1, U2, A2`.\n    -   A new message sent while a reply waits on a client tool or an approval is answered, with the waiting call failed first.\n    -   `continueLastTurn()` is skipped while the reply waits on a client tool or an approval; recovery no longer calls an overridden one.\n    -   Turns store their messages directly: a `persistMessages` override no longer sees a turn's writes.\n    -   `getCurrentAgent().connection` in a turn is the asking tab while it is connected, and its new connection after a reconnect.\n    -   Each turn is traced as one `invoke_agent` span; three setup spans are gone.\n    -   `useAgentChat`: a Clear while a reply streams no longer leaves the partial reply, and a recovering reply is not reported as `error`.\n\n-   [#3988](https://github.com/cloudflare/agents/pull/3988) [`17862ac`](https://github.com/cloudflare/agents/commit/17862ac99e4d9a9c73d1b48adfca68ca655c46c9) Thanks [@mattzcarey](https://github.com/mattzcarey)! - Upgrade `agents`, `@cloudflare/ai-chat` and `@cloudflare/think` together. See [Upgrading from ai-chat 0.12](https://github.com/cloudflare/agents/blob/main/docs/agents/chat-agents.md#upgrading-from-cloudflareai-chat-012) and [Upgrading Think from 0.24](https://github.com/cloudflare/agents/blob/main/docs/think/index.md#upgrading-from-024).\n\n    -   `@cloudflare/ai-chat` and `@cloudflare/think` need `agents` 0.35.0 or later; `agents/chat` is internal and exports less.\n    -   An agent from the previous release migrates its storage in place at its first start; rolling back afterwards is not supported.\n"}
