@@ -2,28 +2,28 @@ about:
   description: "Build and deploy AI Agents on Cloudflare "
   license: MIT
   homepage: https://developers.cloudflare.com/agents/
-  head: b1c689c
+  head: 52a0879
   archived: false
-  latestVersion: "@cloudflare/ai-chat@0.12.4"
-  latestRelease: "@cloudflare/ai-chat@0.12.4"
+  latestVersion: "@cloudflare/think@0.25.1"
+  latestRelease: "@cloudflare/think@0.25.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-08T11:48:08Z
+  collectedAt: 2026-12-09T13:17:26Z
 timeline:
   created: 2025-01-29
-  lastCommit: 2026-12-08
-  lastVersion: 2026-12-04
-  lastRelease: 2026-12-04
+  lastCommit: 2026-12-09
+  lastVersion: 2026-12-08
+  lastRelease: 2026-12-08
   lastPrerelease: 
 popularity:
-  star: 6248
+  star: 6253
   watcher: 33
-  fork: 899
-  release: 433
+  fork: 898
+  release: 436
   contributor: 168
-  pullRequest: 2900
-  issue: 988
+  pullRequest: 2904
+  issue: 989
 language:
-  TypeScript: 22140702
+  TypeScript: 22213681
   TLA: 77075
   JavaScript: 36129
   CSS: 34139
@@ -31,77 +31,77 @@ language:
   Dockerfile: 5576
   Shell: 4385
   HTML: 3773
-totalBytes: 22312687
+totalBytes: 22385666
 recent:
   last30d:
-    since: 2026-11-08
-    release: 9
-    mergedPR: 925
+    since: 2026-11-09
+    release: 12
+    mergedPR: 927
     openPR: 17
-    closedIssue: 60
+    closedIssue: 59
     openIssue: 30
-    commit: 920
+    commit: 923
   last60d:
-    since: 2026-10-09
-    release: 26
-    mergedPR: 1054
+    since: 2026-10-10
+    release: 27
+    mergedPR: 1057
     openPR: 24
-    closedIssue: 124
-    openIssue: 75
-    commit: 1046
+    closedIssue: 125
+    openIssue: 72
+    commit: 1049
   last90d:
-    since: 2026-09-09
-    release: 50
-    mergedPR: 1221
+    since: 2026-09-10
+    release: 53
+    mergedPR: 1217
     openPR: 35
     closedIssue: 169
     openIssue: 103
-    commit: 1216
+    commit: 1219
   last180d:
-    since: 2026-06-11
+    since: 2026-06-12
     release: 100
-    mergedPR: 1423
+    mergedPR: 1422
     openPR: 42
-    closedIssue: 313
-    openIssue: 135
-    commit: 1434
+    closedIssue: 310
+    openIssue: 134
+    commit: 1437
   last360d:
-    since: 2025-12-13
+    since: 2025-12-14
     release: 100
-    mergedPR: 1969
+    mergedPR: 1972
     openPR: 43
-    closedIssue: 615
+    closedIssue: 616
     openIssue: 170
-    commit: 2135
+    commit: 2138
   last720d:
-    since: 2024-12-18
+    since: 2024-12-19
     release: 100
-    mergedPR: 2409
+    mergedPR: 2412
     openPR: 43
-    closedIssue: 816
+    closedIssue: 817
     openIssue: 172
-    commit: 2771
+    commit: 2774
 total:
-  release: 433
-  mergedPR: 2409
+  release: 436
+  mergedPR: 2412
   openPR: 43
-  closedIssue: 816
+  closedIssue: 817
   openIssue: 172
-  commit: 2771
+  commit: 2774
 ---
 path: /home/runner/.x-repo/github.com/cloudflare/agents
-collectedAt: 2026-12-08T11:48:25Z
+collectedAt: 2026-12-09T13:17:41Z
 loc:
   TypeScript:
-    code: 537518
-    comments: 91195
-    blanks: 54255
-    files: 2162
+    code: 537762
+    comments: 91234
+    blanks: 54297
+    files: 2163
   Tsx:
-    code: 74032
-    comments: 3891
-    blanks: 5819
-    files: 196
+    code: 74194
+    comments: 3902
+    blanks: 5840
+    files: 197
   Yaml:
     code: 26209
     comments: 54
@@ -169,8 +169,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 54051
-    blanks: 19317
+    comments: 54094
+    blanks: 19351
     files: 285
   Text:
     code: 0
@@ -178,11 +178,11 @@ loc:
     blanks: 160
     files: 15
 total:
-  code: 679043
-  comments: 151810
-  blanks: 83438
-  files: 3085
+  code: 679449
+  comments: 151903
+  blanks: 83535
+  files: 3087
 ---
 
 ---
-{"id":469389551,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDONxkjBM4b-lDv","tag_name":"@cloudflare/ai-chat@0.12.4","target_commitish":"main","name":"@cloudflare/ai-chat@0.12.4","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-04T16:02:09Z","updated_at":"2026-12-04T16:02:23Z","published_at":"2026-12-04T16:02:23Z","assets":[],"body":"### Patch Changes\n\n-   [#3988](https://github.com/cloudflare/agents/pull/3988) [`17862ac`](https://github.com/cloudflare/agents/commit/17862ac99e4d9a9c73d1b48adfca68ca655c46c9) Thanks [@mattzcarey](https://github.com/mattzcarey)! - `AIChatAgent` and `useAgentChat`. See [Upgrading from ai-chat 0.12](https://github.com/cloudflare/agents/blob/main/docs/agents/chat-agents.md#upgrading-from-cloudflareai-chat-012).\n\n    -   A turn cut off by a restart is recovered under its request id and ends once; a message queued behind it is answered afterwards.\n    -   Rate-limit, transient and overflow errors are retried without `classifyChatError`; `chatRecovery.stableTimeoutMs` is deprecated.\n    -   While a reply cut off mid-stream is continued, `this.messages` ends in a user message asking the model to carry on.\n    -   A message sent while a turn runs is stored when its own turn starts, so the transcript reads `U1, A1, U2, A2`.\n    -   A new message sent while a reply waits on a client tool or an approval is answered, with the waiting call failed first.\n    -   `continueLastTurn()` is skipped while the reply waits on a client tool or an approval; recovery no longer calls an overridden one.\n    -   Turns store their messages directly: a `persistMessages` override no longer sees a turn's writes.\n    -   `getCurrentAgent().connection` in a turn is the asking tab while it is connected, and its new connection after a reconnect.\n    -   Each turn is traced as one `invoke_agent` span; three setup spans are gone.\n    -   `useAgentChat`: a Clear while a reply streams no longer leaves the partial reply, and a recovering reply is not reported as `error`.\n\n-   [#3988](https://github.com/cloudflare/agents/pull/3988) [`17862ac`](https://github.com/cloudflare/agents/commit/17862ac99e4d9a9c73d1b48adfca68ca655c46c9) Thanks [@mattzcarey](https://github.com/mattzcarey)! - Upgrade `agents`, `@cloudflare/ai-chat` and `@cloudflare/think` together. See [Upgrading from ai-chat 0.12](https://github.com/cloudflare/agents/blob/main/docs/agents/chat-agents.md#upgrading-from-cloudflareai-chat-012) and [Upgrading Think from 0.24](https://github.com/cloudflare/agents/blob/main/docs/think/index.md#upgrading-from-024).\n\n    -   `@cloudflare/ai-chat` and `@cloudflare/think` need `agents` 0.35.0 or later; `agents/chat` is internal and exports less.\n    -   An agent from the previous release migrates its storage in place at its first start; rolling back afterwards is not supported.\n"}
+{"id":473931391,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDONxkjBM4cP55_","tag_name":"@cloudflare/think@0.25.1","target_commitish":"main","name":"@cloudflare/think@0.25.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-08T15:23:01Z","updated_at":"2026-12-08T15:23:09Z","published_at":"2026-12-08T15:23:09Z","assets":[],"body":"This release fixes tools returned from `beforeTurn`, gives tools and tool hooks the turn's earlier steps again, and keeps the files of evicted media and fetched responses inside their own folders.\n\n### Upgrading\n\n1.  **Update `agents` to 0.35.1** with Think. Think now requires `agents` >=0.35.1.\n\n### Patch Changes\n\n-   [#3993](https://github.com/cloudflare/agents/pull/3993) [`010234f`](https://github.com/cloudflare/agents/commit/010234f9d527ce2279eb1fa4c23e74ab7c7be839) Thanks [@mattzcarey](https://github.com/mattzcarey)! - A submission whose turn was still working when a restart cut it is continued, however long ago the turn started: `submissionRecoveryStaleMs` now runs from the turn's last activity, not from its start.\n\n-   [#3994](https://github.com/cloudflare/agents/pull/3994) [`3e7cc13`](https://github.com/cloudflare/agents/commit/3e7cc134d98dd759576e448b42df4dcc6f2e9c04) Thanks [@mattzcarey](https://github.com/mattzcarey)! - Think: a turn stopped while its `beforeTurn` hook is still running no longer makes a model call when the hook returns.\n\n-   [#4012](https://github.com/cloudflare/agents/pull/4012) [`c9d6bff`](https://github.com/cloudflare/agents/commit/c9d6bff7e955975220378295cf10780dc031077e) Thanks [@ben-reitz](https://github.com/ben-reitz)! - Think: the `agents` peer dependency is now `>=0.35.1`, the release with the fixes for tools returned from `beforeTurn` and for the `messages` a tool gets.\n\n-   [#4019](https://github.com/cloudflare/agents/pull/4019) [`235f43b`](https://github.com/cloudflare/agents/commit/235f43b4e7896a64e94289fce435b5156264708e) Thanks [@aron-cf](https://github.com/aron-cf)! - Keep media eviction's files inside `/workspace/attachments/evicted` whatever the message ID, and keep fetched files inside `/workspace/fetched` whatever the response's content type.\n\n-   [#4001](https://github.com/cloudflare/agents/pull/4001) [`bf678fa`](https://github.com/cloudflare/agents/commit/bf678fa929d7420256c63c97a00b4febdfe6719d) Thanks [@github-actions](https://github.com/apps/github-actions)! - Think's `beforeTurn` tools reach the model again, run, and keep their approvals across an eviction. See [Per-turn tool overrides](https://developers.cloudflare.com/agents/harnesses/think/tools/).\n\n-   [#4005](https://github.com/cloudflare/agents/pull/4005) [`8536663`](https://github.com/cloudflare/agents/commit/8536663454abf421a5425289276533f68ba03cc6) Thanks [@github-actions](https://github.com/apps/github-actions)! - Think: the `messages` a tool's `execute`, its `needsApproval` and the `beforeToolCall`/`afterToolCall` hooks get include the turn's earlier steps again, as in 0.24.\n"}
