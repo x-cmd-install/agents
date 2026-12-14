@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/cloudflare/agents/releases/476915091",
-  "assets_url": "https://api.github.com/repos/cloudflare/agents/releases/476915091/assets",
-  "upload_url": "https://uploads.github.com/repos/cloudflare/agents/releases/476915091/assets{?name,label}",
-  "html_url": "https://github.com/cloudflare/agents/releases/tag/agents%400.36.0",
-  "id": 476915091,
+  "url": "https://api.github.com/repos/cloudflare/agents/releases/481846585",
+  "assets_url": "https://api.github.com/repos/cloudflare/agents/releases/481846585/assets",
+  "upload_url": "https://uploads.github.com/repos/cloudflare/agents/releases/481846585/assets{?name,label}",
+  "html_url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/voice-deepgram%400.2.1",
+  "id": 481846585,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDONxkjBM4cbSWT",
-  "tag_name": "agents@0.36.0",
+  "node_id": "RE_kwDONxkjBM4cuGU5",
+  "tag_name": "@cloudflare/voice-deepgram@0.2.1",
   "target_commitish": "main",
-  "name": "agents@0.36.0",
+  "name": "@cloudflare/voice-deepgram@0.2.1",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-10T15:45:42Z",
-  "updated_at": "2026-12-10T15:45:50Z",
-  "published_at": "2026-12-10T15:45:50Z",
+  "created_at": "2026-12-14T15:16:49Z",
+  "updated_at": "2026-12-14T15:17:01Z",
+  "published_at": "2026-12-14T15:17:01Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/cloudflare/agents/tarball/agents@0.36.0",
-  "zipball_url": "https://api.github.com/repos/cloudflare/agents/zipball/agents@0.36.0",
-  "body": "### Minor Changes\n\n-   [#4042](https://github.com/cloudflare/agents/pull/4042) [`2479e92`](https://github.com/cloudflare/agents/commit/2479e9292d5bb3dced76e4d3404f254f1a7328ce) Thanks [@ben-reitz](https://github.com/ben-reitz)! - Move to [Pi 1.9.0](https://github.com/earendil-works/pi/releases/tag/v1.9.0): the optional `@earendil-works/chord`, `pi-ai`, `pi-durable`, `pi-schema` and `pi-telemetry` peer ranges are now `~1.9.0`, and the `agents` CLI bundles `@earendil-works/pi-tui` 1.9.0. See [Pi harness](https://github.com/cloudflare/agents/blob/main/docs/agents/harnesses/pi.md).\n\n### Patch Changes\n\n-   [#4028](https://github.com/cloudflare/agents/pull/4028) [`fc135a7`](https://github.com/cloudflare/agents/commit/fc135a7c2e5b88c61ab154fce0f26c858b48b434) Thanks [@ben-reitz](https://github.com/ben-reitz)! - Gemini 3 and later can continue a turn after another model's tool calls: agents sends Google's documented placeholder thought signature for function calls that have none. See [Thought signatures](https://ai.google.dev/gemini-api/docs/thought-signatures?generate-content=true).\n\n-   [#4047](https://github.com/cloudflare/agents/pull/4047) [`437bc24`](https://github.com/cloudflare/agents/commit/437bc24e356ab45c5960a4bd3149ec042c79f733) Thanks [@github-actions](https://github.com/apps/github-actions)! - A running task's wake now comes every 10 s instead of 5 s, so a chat turn longer than 50 s no longer re-arms its Durable Object alarm more than 10 times a minute (`RecurringDurableObjectAlarmWarning`).\n\n-   [#4043](https://github.com/cloudflare/agents/pull/4043) [`c4cadee`](https://github.com/cloudflare/agents/commit/c4cadee469e0833fc86b19b8060147138c825560) Thanks [@ben-reitz](https://github.com/ben-reitz)! - Send MCP servers' `auth_url` only to writable connections; readonly connections get the server list with `auth_url: null`.\n\n-   [#4025](https://github.com/cloudflare/agents/pull/4025) [`9a8b010`](https://github.com/cloudflare/agents/commit/9a8b010bea502e8dd3c4db2a89e113a57e130108) Thanks [@github-actions](https://github.com/apps/github-actions)! - `agents/harness/opencode` supports opencode 2.5.0 (`@opencode/sdk` and `@opencode/plugin`); the peer range stays `^2.2.3`, so no upgrade is required.\n\n-   [#4024](https://github.com/cloudflare/agents/pull/4024) [`52a0879`](https://github.com/cloudflare/agents/commit/52a08792e9cf29ce1771f9197b2a96142dcf4471) Thanks [@github-actions](https://github.com/apps/github-actions)! - `Think.addMessages({ broadcast: false })` honors the option again: no transcript is sent to connected tabs for those messages.\n\n-   [#4048](https://github.com/cloudflare/agents/pull/4048) [`4d13821`](https://github.com/cloudflare/agents/commit/4d138217c47e5bd70a8f81b9f0f5acdfa8e36f6c) Thanks [@github-actions](https://github.com/apps/github-actions)! - Deleting a sub-agent (`dynamicAgents.delete()`, `clearAgentToolRuns()` or a child's `destroy()`) no longer aborts the child while its calls are still closing, so Workers Observability and tail traces stop recording `WorkerRuntimeError: Worker invocation ended with exception`.\n\n-   [#4051](https://github.com/cloudflare/agents/pull/4051) [`24dffca`](https://github.com/cloudflare/agents/commit/24dffcaa4f1b44bbdbdac07e3589050d1cbb2eb3) Thanks [@ben-reitz](https://github.com/ben-reitz)! - A tool result, tool approval or (in `AIChatAgent`) pushed transcript from a readonly connection is ignored. See [Readonly connections](https://developers.cloudflare.com/agents/agent-class/readonly-connections/).\n\n-   [#4049](https://github.com/cloudflare/agents/pull/4049) [`c92b47b`](https://github.com/cloudflare/agents/commit/c92b47b8027ec08cac432f07d7bc4d6aa402c3eb) Thanks [@ben-reitz](https://github.com/ben-reitz)! - A chat turn's `getCurrentAgent().connection` is the socket that sent the request while that socket is open, not another socket with the same id, and a turn a readonly connection asked for stays readonly for `setState()` after the connection closes.\n"
+  "tarball_url": "https://api.github.com/repos/cloudflare/agents/tarball/@cloudflare/voice-deepgram@0.2.1",
+  "zipball_url": "https://api.github.com/repos/cloudflare/agents/zipball/@cloudflare/voice-deepgram@0.2.1",
+  "body": "### Patch Changes\n\n-   [#3554](https://github.com/cloudflare/agents/pull/3554) [`af51d73`](https://github.com/cloudflare/agents/commit/af51d732d66a19959fb1c84710b1f758a401e7bf) Thanks [@github-actions](https://github.com/apps/github-actions)! - Fix `DeepgramSTT` failing to connect on Workers: the WebSocket upgrade now uses an `https://` URL, because `fetch()` rejects `wss://` URLs.\n"
 }

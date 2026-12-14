@@ -1,0 +1,187 @@
+about:
+  description: "Build and deploy AI Agents on Cloudflare "
+  license: MIT
+  homepage: https://developers.cloudflare.com/agents/
+  head: 4d40001
+  archived: false
+  latestVersion: "@cloudflare/voice-deepgram@0.2.1"
+  latestRelease: "@cloudflare/voice-deepgram@0.2.1"
+  latestPrerelease: ""
+  collectedAt: 2026-12-14T16:19:51Z
+timeline:
+  created: 2025-01-29
+  lastCommit: 2026-12-14
+  lastVersion: 2026-12-14
+  lastRelease: 2026-12-14
+  lastPrerelease: 
+popularity:
+  star: 6265
+  watcher: 33
+  fork: 911
+  release: 445
+  contributor: 169
+  pullRequest: 2939
+  issue: 1005
+language:
+  TypeScript: 22295933
+  TLA: 77075
+  JavaScript: 36129
+  CSS: 34139
+  Astro: 10908
+  Dockerfile: 5576
+  Shell: 4385
+  HTML: 3773
+totalBytes: 22467918
+recent:
+  last30d:
+    since: 2026-11-14
+    release: 21
+    mergedPR: 936
+    openPR: 22
+    closedIssue: 65
+    openIssue: 29
+    commit: 940
+  last60d:
+    since: 2026-10-15
+    release: 34
+    mergedPR: 1062
+    openPR: 27
+    closedIssue: 140
+    openIssue: 63
+    commit: 1050
+  last90d:
+    since: 2026-09-15
+    release: 51
+    mergedPR: 1235
+    openPR: 35
+    closedIssue: 169
+    openIssue: 95
+    commit: 1239
+  last180d:
+    since: 2026-06-17
+    release: 100
+    mergedPR: 1438
+    openPR: 45
+    closedIssue: 325
+    openIssue: 127
+    commit: 1450
+  last360d:
+    since: 2025-12-19
+    release: 100
+    mergedPR: 1997
+    openPR: 46
+    closedIssue: 634
+    openIssue: 167
+    commit: 2145
+  last720d:
+    since: 2024-12-24
+    release: 100
+    mergedPR: 2440
+    openPR: 46
+    closedIssue: 836
+    openIssue: 169
+    commit: 2802
+total:
+  release: 445
+  mergedPR: 2440
+  openPR: 46
+  closedIssue: 836
+  openIssue: 169
+  commit: 2802
+---
+path: /home/runner/.x-repo/github.com/cloudflare/agents
+collectedAt: 2026-12-14T16:20:11Z
+loc:
+  TypeScript:
+    code: 539750
+    comments: 91468
+    blanks: 54490
+    files: 2170
+  Tsx:
+    code: 74194
+    comments: 3902
+    blanks: 5840
+    files: 197
+  Yaml:
+    code: 25865
+    comments: 54
+    blanks: 1740
+    files: 6
+  Json:
+    code: 22208
+    comments: 0
+    blanks: 5
+    files: 241
+  Css:
+    code: 4562
+    comments: 572
+    blanks: 730
+    files: 69
+  JavaScript:
+    code: 1277
+    comments: 151
+    blanks: 74
+    files: 14
+  Html:
+    code: 1030
+    comments: 4
+    blanks: 0
+    files: 71
+  Rust:
+    code: 670
+    comments: 7
+    blanks: 46
+    files: 1
+  ForgeConfig:
+    code: 188
+    comments: 0
+    blanks: 0
+    files: 9
+  Sh:
+    code: 122
+    comments: 14
+    blanks: 12
+    files: 1
+  Dockerfile:
+    code: 58
+    comments: 85
+    blanks: 16
+    files: 3
+  Svg:
+    code: 47
+    comments: 8
+    blanks: 4
+    files: 7
+  Toml:
+    code: 32
+    comments: 0
+    blanks: 7
+    files: 3
+  Vue:
+    code: 29
+    comments: 0
+    blanks: 3
+    files: 1
+  Xml:
+    code: 6
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 54173
+    blanks: 19413
+    files: 285
+  Text:
+    code: 0
+    comments: 733
+    blanks: 160
+    files: 15
+total:
+  code: 681094
+  comments: 152216
+  blanks: 83774
+  files: 3094
+---
+
+---
