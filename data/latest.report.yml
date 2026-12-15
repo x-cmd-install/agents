@@ -2,28 +2,28 @@ about:
   description: "Build and deploy AI Agents on Cloudflare "
   license: MIT
   homepage: https://developers.cloudflare.com/agents/
-  head: 4d40001
+  head: c0b41c0
   archived: false
-  latestVersion: "@cloudflare/voice-deepgram@0.2.1"
-  latestRelease: "@cloudflare/voice-deepgram@0.2.1"
+  latestVersion: "@cloudflare/ai-chat@0.13.0"
+  latestRelease: "@cloudflare/ai-chat@0.13.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-14T16:19:51Z
+  collectedAt: 2026-12-15T21:46:47Z
 timeline:
   created: 2025-01-29
-  lastCommit: 2026-12-14
-  lastVersion: 2026-12-14
-  lastRelease: 2026-12-14
+  lastCommit: 2026-12-15
+  lastVersion: 2026-12-15
+  lastRelease: 2026-12-15
   lastPrerelease: 
 popularity:
-  star: 6265
+  star: 6273
   watcher: 33
-  fork: 911
-  release: 445
+  fork: 915
+  release: 451
   contributor: 169
-  pullRequest: 2939
+  pullRequest: 2946
   issue: 1005
 language:
-  TypeScript: 22295933
+  TypeScript: 22624787
   TLA: 77075
   JavaScript: 36129
   CSS: 34139
@@ -31,72 +31,72 @@ language:
   Dockerfile: 5576
   Shell: 4385
   HTML: 3773
-totalBytes: 22467918
+totalBytes: 22796772
 recent:
   last30d:
-    since: 2026-11-14
-    release: 21
-    mergedPR: 936
+    since: 2026-11-15
+    release: 27
+    mergedPR: 943
     openPR: 22
-    closedIssue: 65
+    closedIssue: 63
     openIssue: 29
-    commit: 940
+    commit: 947
   last60d:
-    since: 2026-10-15
-    release: 34
-    mergedPR: 1062
+    since: 2026-10-16
+    release: 40
+    mergedPR: 1064
     openPR: 27
-    closedIssue: 140
-    openIssue: 63
-    commit: 1050
+    closedIssue: 138
+    openIssue: 62
+    commit: 1057
   last90d:
-    since: 2026-09-15
-    release: 51
-    mergedPR: 1235
-    openPR: 35
-    closedIssue: 169
+    since: 2026-09-16
+    release: 57
+    mergedPR: 1236
+    openPR: 33
+    closedIssue: 168
     openIssue: 95
-    commit: 1239
+    commit: 1246
   last180d:
-    since: 2026-06-17
+    since: 2026-06-18
     release: 100
-    mergedPR: 1438
-    openPR: 45
-    closedIssue: 325
+    mergedPR: 1445
+    openPR: 44
+    closedIssue: 323
     openIssue: 127
-    commit: 1450
+    commit: 1457
   last360d:
-    since: 2025-12-19
+    since: 2025-12-20
     release: 100
-    mergedPR: 1997
+    mergedPR: 2004
     openPR: 46
-    closedIssue: 634
+    closedIssue: 633
     openIssue: 167
-    commit: 2145
+    commit: 2152
   last720d:
-    since: 2024-12-24
+    since: 2024-12-25
     release: 100
-    mergedPR: 2440
+    mergedPR: 2447
     openPR: 46
     closedIssue: 836
     openIssue: 169
-    commit: 2802
+    commit: 2809
 total:
-  release: 445
-  mergedPR: 2440
+  release: 451
+  mergedPR: 2447
   openPR: 46
   closedIssue: 836
   openIssue: 169
-  commit: 2802
+  commit: 2809
 ---
 path: /home/runner/.x-repo/github.com/cloudflare/agents
-collectedAt: 2026-12-14T16:20:11Z
+collectedAt: 2026-12-15T21:47:15Z
 loc:
   TypeScript:
-    code: 539750
-    comments: 91468
-    blanks: 54490
-    files: 2170
+    code: 548820
+    comments: 91871
+    blanks: 55075
+    files: 2195
   Tsx:
     code: 74194
     comments: 3902
@@ -108,7 +108,7 @@ loc:
     blanks: 1740
     files: 6
   Json:
-    code: 22208
+    code: 22225
     comments: 0
     blanks: 5
     files: 241
@@ -169,20 +169,20 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 54173
-    blanks: 19413
-    files: 285
+    comments: 54722
+    blanks: 19609
+    files: 291
   Text:
     code: 0
     comments: 733
     blanks: 160
     files: 15
 total:
-  code: 681094
-  comments: 152216
-  blanks: 83774
-  files: 3094
+  code: 690181
+  comments: 153168
+  blanks: 84555
+  files: 3125
 ---
 
 ---
-{"id":481846585,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDONxkjBM4cuGU5","tag_name":"@cloudflare/voice-deepgram@0.2.1","target_commitish":"main","name":"@cloudflare/voice-deepgram@0.2.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-14T15:16:49Z","updated_at":"2026-12-14T15:17:01Z","published_at":"2026-12-14T15:17:01Z","assets":[],"body":"### Patch Changes\n\n-   [#3554](https://github.com/cloudflare/agents/pull/3554) [`af51d73`](https://github.com/cloudflare/agents/commit/af51d732d66a19959fb1c84710b1f758a401e7bf) Thanks [@github-actions](https://github.com/apps/github-actions)! - Fix `DeepgramSTT` failing to connect on Workers: the WebSocket upgrade now uses an `https://` URL, because `fetch()` rejects `wss://` URLs.\n"}
+{"id":483889365,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDONxkjBM4c15DV","tag_name":"@cloudflare/ai-chat@0.13.0","target_commitish":"main","name":"@cloudflare/ai-chat@0.13.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-15T21:09:31Z","updated_at":"2026-12-15T21:09:39Z","published_at":"2026-12-15T21:09:39Z","assets":[],"body":"This release adds a `tracing` property that sends each turn's `invoke_agent` span through the `otlp` binding, recording content by default. Pass the same object to `wrapAISDK` in `onChatMessage` and the call's model and tool spans join the turn.\n\n### Upgrading\n\n1.  **Update `agents` to 0.37.0** with AI Chat. AI Chat 0.13.0 requires `agents` >=0.37.0.\n2.  **Set `tracing` to see turns in the Agents view.** Without it, the turn's GenAI spans are Workers custom spans as before, which no longer reach the agent traces view. See [Migrate AIChatAgent tracing to OTLP](https://github.com/cloudflare/agents/blob/main/docs/agents/migration-to-otlp-tracing-ai-chat.md).\n\n### Minor Changes\n\n-   [#4086](https://github.com/cloudflare/agents/pull/4086) [`d8b4b00`](https://github.com/cloudflare/agents/commit/d8b4b00ec24b469d748c7f774509ec4afc1f9244) Thanks [@msmps](https://github.com/msmps)! - Send AI SDK GenAI spans through the `otlp` binding with `otlpTracing()`, `wrapAISDK(ai, { tracing })`, `cloudflareTelemetry()`, and the `tracing` property on `AIChatAgent` and `Think`; `tracing` accepts `{ exporter }` or an `otlpTracing()` instance with optional identity defaults. OTLP tracing, including `PiHarness` and `piTracing()`, now records messages, system instructions, tool definitions, tool payloads and error text by default. Set `content: false` to retain metadata only or disable individual categories. See [AI SDK tracing](https://developers.cloudflare.com/agents/api-reference/observability/#ai-sdk-tracing).\n\n### Patch Changes\n\n-   AI Chat: the `agents` peer dependency is now `>=0.37.0`, the release with the tracing exports AI Chat imports.\n"}
