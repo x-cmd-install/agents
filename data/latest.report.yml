@@ -7,7 +7,7 @@ about:
   latestVersion: "@cloudflare/ai-chat@0.13.0"
   latestRelease: "@cloudflare/ai-chat@0.13.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-15T21:46:47Z
+  collectedAt: 2026-12-16T16:08:40Z
 timeline:
   created: 2025-01-29
   lastCommit: 2026-12-15
@@ -17,11 +17,11 @@ timeline:
 popularity:
   star: 6273
   watcher: 33
-  fork: 915
+  fork: 918
   release: 451
   contributor: 169
-  pullRequest: 2946
-  issue: 1005
+  pullRequest: 2948
+  issue: 1008
 language:
   TypeScript: 22624787
   TLA: 77075
@@ -34,63 +34,63 @@ language:
 totalBytes: 22796772
 recent:
   last30d:
-    since: 2026-11-15
+    since: 2026-11-16
     release: 27
-    mergedPR: 943
-    openPR: 22
+    mergedPR: 941
+    openPR: 24
     closedIssue: 63
-    openIssue: 29
+    openIssue: 31
     commit: 947
   last60d:
-    since: 2026-10-16
+    since: 2026-10-17
     release: 40
     mergedPR: 1064
-    openPR: 27
-    closedIssue: 138
-    openIssue: 62
+    openPR: 28
+    closedIssue: 139
+    openIssue: 61
     commit: 1057
   last90d:
-    since: 2026-09-16
+    since: 2026-09-17
     release: 57
-    mergedPR: 1236
-    openPR: 33
-    closedIssue: 168
-    openIssue: 95
+    mergedPR: 1235
+    openPR: 35
+    closedIssue: 169
+    openIssue: 96
     commit: 1246
   last180d:
-    since: 2026-06-18
+    since: 2026-06-19
     release: 100
-    mergedPR: 1445
-    openPR: 44
-    closedIssue: 323
-    openIssue: 127
+    mergedPR: 1444
+    openPR: 45
+    closedIssue: 322
+    openIssue: 128
     commit: 1457
   last360d:
-    since: 2025-12-20
+    since: 2025-12-21
     release: 100
-    mergedPR: 2004
-    openPR: 46
-    closedIssue: 633
-    openIssue: 167
+    mergedPR: 1996
+    openPR: 48
+    closedIssue: 634
+    openIssue: 169
     commit: 2152
   last720d:
-    since: 2024-12-25
+    since: 2024-12-26
     release: 100
     mergedPR: 2447
-    openPR: 46
-    closedIssue: 836
-    openIssue: 169
+    openPR: 48
+    closedIssue: 837
+    openIssue: 171
     commit: 2809
 total:
   release: 451
   mergedPR: 2447
-  openPR: 46
-  closedIssue: 836
-  openIssue: 169
+  openPR: 48
+  closedIssue: 837
+  openIssue: 171
   commit: 2809
 ---
 path: /home/runner/.x-repo/github.com/cloudflare/agents
-collectedAt: 2026-12-15T21:47:15Z
+collectedAt: 2026-12-16T16:08:56Z
 loc:
   TypeScript:
     code: 548820
