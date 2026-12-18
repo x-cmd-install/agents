@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/cloudflare/agents/releases/483889365",
-  "assets_url": "https://api.github.com/repos/cloudflare/agents/releases/483889365/assets",
-  "upload_url": "https://uploads.github.com/repos/cloudflare/agents/releases/483889365/assets{?name,label}",
-  "html_url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/ai-chat%400.13.0",
-  "id": 483889365,
+  "url": "https://api.github.com/repos/cloudflare/agents/releases/486682341",
+  "assets_url": "https://api.github.com/repos/cloudflare/agents/releases/486682341/assets",
+  "upload_url": "https://uploads.github.com/repos/cloudflare/agents/releases/486682341/assets{?name,label}",
+  "html_url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/codemode%400.5.10",
+  "id": 486682341,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDONxkjBM4c15DV",
-  "tag_name": "@cloudflare/ai-chat@0.13.0",
+  "node_id": "RE_kwDONxkjBM4dAi7l",
+  "tag_name": "@cloudflare/codemode@0.5.10",
   "target_commitish": "main",
-  "name": "@cloudflare/ai-chat@0.13.0",
+  "name": "@cloudflare/codemode@0.5.10",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-15T21:09:31Z",
-  "updated_at": "2026-12-15T21:09:39Z",
-  "published_at": "2026-12-15T21:09:39Z",
+  "created_at": "2026-12-17T16:33:47Z",
+  "updated_at": "2026-12-17T16:33:52Z",
+  "published_at": "2026-12-17T16:33:52Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/cloudflare/agents/tarball/@cloudflare/ai-chat@0.13.0",
-  "zipball_url": "https://api.github.com/repos/cloudflare/agents/zipball/@cloudflare/ai-chat@0.13.0",
-  "body": "This release adds a `tracing` property that sends each turn's `invoke_agent` span through the `otlp` binding, recording content by default. Pass the same object to `wrapAISDK` in `onChatMessage` and the call's model and tool spans join the turn.\n\n### Upgrading\n\n1.  **Update `agents` to 0.37.0** with AI Chat. AI Chat 0.13.0 requires `agents` >=0.37.0.\n2.  **Set `tracing` to see turns in the Agents view.** Without it, the turn's GenAI spans are Workers custom spans as before, which no longer reach the agent traces view. See [Migrate AIChatAgent tracing to OTLP](https://github.com/cloudflare/agents/blob/main/docs/agents/migration-to-otlp-tracing-ai-chat.md).\n\n### Minor Changes\n\n-   [#4086](https://github.com/cloudflare/agents/pull/4086) [`d8b4b00`](https://github.com/cloudflare/agents/commit/d8b4b00ec24b469d748c7f774509ec4afc1f9244) Thanks [@msmps](https://github.com/msmps)! - Send AI SDK GenAI spans through the `otlp` binding with `otlpTracing()`, `wrapAISDK(ai, { tracing })`, `cloudflareTelemetry()`, and the `tracing` property on `AIChatAgent` and `Think`; `tracing` accepts `{ exporter }` or an `otlpTracing()` instance with optional identity defaults. OTLP tracing, including `PiHarness` and `piTracing()`, now records messages, system instructions, tool definitions, tool payloads and error text by default. Set `content: false` to retain metadata only or disable individual categories. See [AI SDK tracing](https://developers.cloudflare.com/agents/api-reference/observability/#ai-sdk-tracing).\n\n### Patch Changes\n\n-   AI Chat: the `agents` peer dependency is now `>=0.37.0`, the release with the tracing exports AI Chat imports.\n"
+  "tarball_url": "https://api.github.com/repos/cloudflare/agents/tarball/@cloudflare/codemode@0.5.10",
+  "zipball_url": "https://api.github.com/repos/cloudflare/agents/zipball/@cloudflare/codemode@0.5.10",
+  "body": "### Patch Changes\n\n-   [#4093](https://github.com/cloudflare/agents/pull/4093) [`b3a375a`](https://github.com/cloudflare/agents/commit/b3a375ab6553e0c2e4fbb05027bafc57e0518d70) Thanks [@github-actions](https://github.com/apps/github-actions)! - Fix `DynamicWorkerExecutor` failing on the first call to a provider named `result`.\n"
 }

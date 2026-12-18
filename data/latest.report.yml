@@ -2,28 +2,28 @@ about:
   description: "Build and deploy AI Agents on Cloudflare "
   license: MIT
   homepage: https://developers.cloudflare.com/agents/
-  head: dd709ba
+  head: 2a010c5
   archived: false
-  latestVersion: "@cloudflare/ai-chat@0.13.0"
-  latestRelease: "@cloudflare/ai-chat@0.13.0"
+  latestVersion: "@cloudflare/codemode@0.5.10"
+  latestRelease: "@cloudflare/codemode@0.5.10"
   latestPrerelease: ""
-  collectedAt: 2026-12-17T11:07:41Z
+  collectedAt: 2026-12-18T06:28:31Z
 timeline:
   created: 2025-01-29
   lastCommit: 2026-12-17
-  lastVersion: 2026-12-15
-  lastRelease: 2026-12-15
+  lastVersion: 2026-12-17
+  lastRelease: 2026-12-17
   lastPrerelease: 
 popularity:
-  star: 6277
+  star: 6280
   watcher: 33
-  fork: 920
-  release: 451
+  fork: 921
+  release: 453
   contributor: 169
-  pullRequest: 2955
-  issue: 1015
+  pullRequest: 2957
+  issue: 1017
 language:
-  TypeScript: 22625854
+  TypeScript: 22638919
   TLA: 77075
   JavaScript: 36129
   CSS: 34139
@@ -31,71 +31,71 @@ language:
   Dockerfile: 5576
   Shell: 4385
   HTML: 3773
-totalBytes: 22797839
+totalBytes: 22810904
 recent:
   last30d:
-    since: 2026-11-17
-    release: 27
+    since: 2026-11-18
+    release: 29
     mergedPR: 940
-    openPR: 28
-    closedIssue: 62
+    openPR: 27
+    closedIssue: 58
     openIssue: 35
-    commit: 950
+    commit: 953
   last60d:
-    since: 2026-10-18
-    release: 40
-    mergedPR: 1067
-    openPR: 32
-    closedIssue: 141
+    since: 2026-10-19
+    release: 42
+    mergedPR: 1066
+    openPR: 31
+    closedIssue: 142
     openIssue: 65
-    commit: 1060
+    commit: 1063
   last90d:
-    since: 2026-09-18
-    release: 57
-    mergedPR: 1236
-    openPR: 38
-    closedIssue: 168
-    openIssue: 100
-    commit: 1249
+    since: 2026-09-19
+    release: 55
+    mergedPR: 1239
+    openPR: 37
+    closedIssue: 170
+    openIssue: 99
+    commit: 1252
   last180d:
-    since: 2026-06-20
+    since: 2026-06-21
     release: 100
-    mergedPR: 1445
-    openPR: 49
-    closedIssue: 325
-    openIssue: 132
-    commit: 1460
+    mergedPR: 1448
+    openPR: 48
+    closedIssue: 328
+    openIssue: 131
+    commit: 1463
   last360d:
-    since: 2025-12-22
+    since: 2025-12-23
     release: 100
-    mergedPR: 1996
-    openPR: 52
-    closedIssue: 637
-    openIssue: 173
-    commit: 2155
+    mergedPR: 1999
+    openPR: 51
+    closedIssue: 639
+    openIssue: 172
+    commit: 2158
   last720d:
-    since: 2024-12-27
+    since: 2024-12-28
     release: 100
-    mergedPR: 2450
-    openPR: 52
-    closedIssue: 840
-    openIssue: 175
-    commit: 2812
+    mergedPR: 2453
+    openPR: 51
+    closedIssue: 843
+    openIssue: 174
+    commit: 2815
 total:
-  release: 451
-  mergedPR: 2450
-  openPR: 52
-  closedIssue: 840
-  openIssue: 175
-  commit: 2812
+  release: 453
+  mergedPR: 2453
+  openPR: 51
+  closedIssue: 843
+  openIssue: 174
+  commit: 2815
 ---
 path: /home/runner/.x-repo/github.com/cloudflare/agents
-collectedAt: 2026-12-17T11:08:28Z
+collectedAt: 2026-12-18T06:28:43Z
 loc:
   TypeScript:
-    code: 548848
-    comments: 91871
-    blanks: 55077
+    code: 549165
+    comments: 91889
+    blanks: 55106
     files: 2195
   Tsx:
     code: 74194
@@ -169,8 +169,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 54722
-    blanks: 19609
+    comments: 54739
+    blanks: 19619
     files: 291
   Text:
     code: 0
@@ -178,11 +178,11 @@ loc:
     blanks: 160
     files: 15
 total:
-  code: 689927
-  comments: 153168
-  blanks: 84543
+  code: 690244
+  comments: 153203
+  blanks: 84582
   files: 3125
 ---
 
 ---
-{"id":483889365,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDONxkjBM4c15DV","tag_name":"@cloudflare/ai-chat@0.13.0","target_commitish":"main","name":"@cloudflare/ai-chat@0.13.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-15T21:09:31Z","updated_at":"2026-12-15T21:09:39Z","published_at":"2026-12-15T21:09:39Z","assets":[],"body":"This release adds a `tracing` property that sends each turn's `invoke_agent` span through the `otlp` binding, recording content by default. Pass the same object to `wrapAISDK` in `onChatMessage` and the call's model and tool spans join the turn.\n\n### Upgrading\n\n1.  **Update `agents` to 0.37.0** with AI Chat. AI Chat 0.13.0 requires `agents` >=0.37.0.\n2.  **Set `tracing` to see turns in the Agents view.** Without it, the turn's GenAI spans are Workers custom spans as before, which no longer reach the agent traces view. See [Migrate AIChatAgent tracing to OTLP](https://github.com/cloudflare/agents/blob/main/docs/agents/migration-to-otlp-tracing-ai-chat.md).\n\n### Minor Changes\n\n-   [#4086](https://github.com/cloudflare/agents/pull/4086) [`d8b4b00`](https://github.com/cloudflare/agents/commit/d8b4b00ec24b469d748c7f774509ec4afc1f9244) Thanks [@msmps](https://github.com/msmps)! - Send AI SDK GenAI spans through the `otlp` binding with `otlpTracing()`, `wrapAISDK(ai, { tracing })`, `cloudflareTelemetry()`, and the `tracing` property on `AIChatAgent` and `Think`; `tracing` accepts `{ exporter }` or an `otlpTracing()` instance with optional identity defaults. OTLP tracing, including `PiHarness` and `piTracing()`, now records messages, system instructions, tool definitions, tool payloads and error text by default. Set `content: false` to retain metadata only or disable individual categories. See [AI SDK tracing](https://developers.cloudflare.com/agents/api-reference/observability/#ai-sdk-tracing).\n\n### Patch Changes\n\n-   AI Chat: the `agents` peer dependency is now `>=0.37.0`, the release with the tracing exports AI Chat imports.\n"}
+{"id":486682341,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDONxkjBM4dAi7l","tag_name":"@cloudflare/codemode@0.5.10","target_commitish":"main","name":"@cloudflare/codemode@0.5.10","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-17T16:33:47Z","updated_at":"2026-12-17T16:33:52Z","published_at":"2026-12-17T16:33:52Z","assets":[],"body":"### Patch Changes\n\n-   [#4093](https://github.com/cloudflare/agents/pull/4093) [`b3a375a`](https://github.com/cloudflare/agents/commit/b3a375ab6553e0c2e4fbb05027bafc57e0518d70) Thanks [@github-actions](https://github.com/apps/github-actions)! - Fix `DynamicWorkerExecutor` failing on the first call to a provider named `result`.\n"}
