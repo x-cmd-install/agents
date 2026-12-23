@@ -2,28 +2,28 @@ about:
   description: "Build and deploy AI Agents on Cloudflare "
   license: MIT
   homepage: https://developers.cloudflare.com/agents/
-  head: add0fdd
+  head: 5583b79
   archived: false
-  latestVersion: "@cloudflare/codemode@0.5.10"
-  latestRelease: "@cloudflare/codemode@0.5.10"
+  latestVersion: "agents@0.38.1"
+  latestRelease: "agents@0.38.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-22T07:38:55Z
+  collectedAt: 2026-12-23T07:11:15Z
 timeline:
   created: 2025-01-29
-  lastCommit: 2026-12-21
-  lastVersion: 2026-12-17
-  lastRelease: 2026-12-17
+  lastCommit: 2026-12-22
+  lastVersion: 2026-12-22
+  lastRelease: 2026-12-22
   lastPrerelease: 
 popularity:
-  star: 6304
+  star: 6310
   watcher: 33
-  fork: 923
-  release: 453
+  fork: 924
+  release: 457
   contributor: 170
-  pullRequest: 2964
-  issue: 1020
+  pullRequest: 2976
+  issue: 1022
 language:
-  TypeScript: 22664292
+  TypeScript: 22820468
   TLA: 77075
   JavaScript: 36129
   CSS: 34139
@@ -31,86 +31,86 @@ language:
   Dockerfile: 5576
   Shell: 4385
   HTML: 3773
-totalBytes: 22836277
+totalBytes: 22992453
 recent:
   last30d:
-    since: 2026-11-22
-    release: 26
-    mergedPR: 882
-    openPR: 23
-    closedIssue: 59
-    openIssue: 30
-    commit: 634
+    since: 2026-11-23
+    release: 30
+    mergedPR: 835
+    openPR: 11
+    closedIssue: 57
+    openIssue: 31
+    commit: 645
   last60d:
-    since: 2026-10-23
-    release: 36
-    mergedPR: 1033
-    openPR: 27
-    closedIssue: 136
-    openIssue: 48
-    commit: 1014
+    since: 2026-10-24
+    release: 39
+    mergedPR: 1044
+    openPR: 15
+    closedIssue: 133
+    openIssue: 50
+    commit: 1025
   last90d:
-    since: 2026-09-23
-    release: 55
-    mergedPR: 1225
-    openPR: 34
+    since: 2026-09-24
+    release: 59
+    mergedPR: 1221
+    openPR: 22
     closedIssue: 172
     openIssue: 95
-    commit: 1212
+    commit: 1223
   last180d:
-    since: 2026-06-25
+    since: 2026-06-26
     release: 100
-    mergedPR: 1436
-    openPR: 45
-    closedIssue: 329
-    openIssue: 126
-    commit: 1425
+    mergedPR: 1446
+    openPR: 33
+    closedIssue: 328
+    openIssue: 128
+    commit: 1436
   last360d:
-    since: 2025-12-27
+    since: 2025-12-28
     release: 100
-    mergedPR: 2006
-    openPR: 48
-    closedIssue: 646
-    openIssue: 168
-    commit: 2158
-  last720d:
-    since: 2025-01-01
-    release: 100
-    mergedPR: 2461
-    openPR: 48
-    closedIssue: 850
+    mergedPR: 2017
+    openPR: 36
+    closedIssue: 645
     openIssue: 170
-    commit: 2823
+    commit: 2169
+  last720d:
+    since: 2025-01-02
+    release: 100
+    mergedPR: 2472
+    openPR: 36
+    closedIssue: 850
+    openIssue: 172
+    commit: 2834
 total:
-  release: 453
-  mergedPR: 2461
-  openPR: 48
+  release: 457
+  mergedPR: 2472
+  openPR: 36
   closedIssue: 850
-  openIssue: 170
-  commit: 2823
+  openIssue: 172
+  commit: 2834
 ---
 path: /home/runner/.x-repo/github.com/cloudflare/agents
-collectedAt: 2026-12-22T07:39:27Z
+collectedAt: 2026-12-23T07:11:29Z
 loc:
   TypeScript:
-    code: 549796
-    comments: 91957
-    blanks: 55148
-    files: 2197
+    code: 555325
+    comments: 92470
+    blanks: 55508
+    files: 2234
   Tsx:
-    code: 74194
+    code: 74195
     comments: 3902
     blanks: 5840
     files: 197
   Yaml:
-    code: 24611
+    code: 24393
     comments: 54
-    blanks: 1727
+    blanks: 1717
     files: 6
   Json:
-    code: 22226
+    code: 22501
     comments: 0
-    blanks: 5
+    blanks: 0
     files: 241
   Css:
     code: 4562
@@ -152,16 +152,16 @@ loc:
     comments: 8
     blanks: 4
     files: 7
-  Toml:
-    code: 32
-    comments: 0
-    blanks: 7
-    files: 3
   Vue:
     code: 29
     comments: 0
     blanks: 3
     files: 1
+  Toml:
+    code: 19
+    comments: 0
+    blanks: 3
+    files: 2
   Xml:
     code: 6
     comments: 0
@@ -169,20 +169,20 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 54739
-    blanks: 19619
-    files: 291
+    comments: 48901
+    blanks: 18347
+    files: 269
   Text:
     code: 0
     comments: 733
     blanks: 160
     files: 15
 total:
-  code: 689904
-  comments: 153271
-  blanks: 84625
-  files: 3127
+  code: 695152
+  comments: 147925
+  blanks: 83687
+  files: 3141
 ---
 
 ---
-{"id":486682341,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDONxkjBM4dAi7l","tag_name":"@cloudflare/codemode@0.5.10","target_commitish":"main","name":"@cloudflare/codemode@0.5.10","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-17T16:33:47Z","updated_at":"2026-12-17T16:33:52Z","published_at":"2026-12-17T16:33:52Z","assets":[],"body":"### Patch Changes\n\n-   [#4093](https://github.com/cloudflare/agents/pull/4093) [`b3a375a`](https://github.com/cloudflare/agents/commit/b3a375ab6553e0c2e4fbb05027bafc57e0518d70) Thanks [@github-actions](https://github.com/apps/github-actions)! - Fix `DynamicWorkerExecutor` failing on the first call to a provider named `result`.\n"}
+{"id":493218018,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDONxkjBM4dZeji","tag_name":"agents@0.38.1","target_commitish":"main","name":"agents@0.38.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-22T17:05:12Z","updated_at":"2026-12-22T17:05:15Z","published_at":"2026-12-22T17:05:15Z","assets":[],"body":"### Patch Changes\n\n-   [#4139](https://github.com/cloudflare/agents/pull/4139) [`4b8e9df`](https://github.com/cloudflare/agents/commit/4b8e9dff7357f40879674e0696b1f67ce26d140b) Thanks [@msmps](https://github.com/msmps)! - `execute_tool` spans describe the MCP call a tool makes: the server, client, outcome and response size. Their `gen_ai.tool.type` is now `extension`, not `function`. With the AI SDK and Think, `error.type` is now `tool_error` for a `getAITools()` tool's `isError` result and the JSON-RPC code for a JSON-RPC error; other failures still record the error's class. `piTracing()` gains `identifyTool` to name and type tool calls, and `state` to keep its answers across restarts. See [Observability](https://developers.cloudflare.com/agents/api-reference/observability/).\n"}

@@ -1,0 +1,187 @@
+about:
+  description: "Build and deploy AI Agents on Cloudflare "
+  license: MIT
+  homepage: https://developers.cloudflare.com/agents/
+  head: 5583b79
+  archived: false
+  latestVersion: "agents@0.38.1"
+  latestRelease: "agents@0.38.1"
+  latestPrerelease: ""
+  collectedAt: 2026-12-23T07:11:15Z
+timeline:
+  created: 2025-01-29
+  lastCommit: 2026-12-22
+  lastVersion: 2026-12-22
+  lastRelease: 2026-12-22
+  lastPrerelease: 
+popularity:
+  star: 6310
+  watcher: 33
+  fork: 924
+  release: 457
+  contributor: 170
+  pullRequest: 2976
+  issue: 1022
+language:
+  TypeScript: 22820468
+  TLA: 77075
+  JavaScript: 36129
+  CSS: 34139
+  Astro: 10908
+  Dockerfile: 5576
+  Shell: 4385
+  HTML: 3773
+totalBytes: 22992453
+recent:
+  last30d:
+    since: 2026-11-23
+    release: 30
+    mergedPR: 835
+    openPR: 11
+    closedIssue: 57
+    openIssue: 31
+    commit: 645
+  last60d:
+    since: 2026-10-24
+    release: 39
+    mergedPR: 1044
+    openPR: 15
+    closedIssue: 133
+    openIssue: 50
+    commit: 1025
+  last90d:
+    since: 2026-09-24
+    release: 59
+    mergedPR: 1221
+    openPR: 22
+    closedIssue: 172
+    openIssue: 95
+    commit: 1223
+  last180d:
+    since: 2026-06-26
+    release: 100
+    mergedPR: 1446
+    openPR: 33
+    closedIssue: 328
+    openIssue: 128
+    commit: 1436
+  last360d:
+    since: 2025-12-28
+    release: 100
+    mergedPR: 2017
+    openPR: 36
+    closedIssue: 645
+    openIssue: 170
+    commit: 2169
+  last720d:
+    since: 2025-01-02
+    release: 100
+    mergedPR: 2472
+    openPR: 36
+    closedIssue: 850
+    openIssue: 172
+    commit: 2834
+total:
+  release: 457
+  mergedPR: 2472
+  openPR: 36
+  closedIssue: 850
+  openIssue: 172
+  commit: 2834
+---
+path: /home/runner/.x-repo/github.com/cloudflare/agents
+collectedAt: 2026-12-23T07:11:29Z
+loc:
+  TypeScript:
+    code: 555325
+    comments: 92470
+    blanks: 55508
+    files: 2234
+  Tsx:
+    code: 74195
+    comments: 3902
+    blanks: 5840
+    files: 197
+  Yaml:
+    code: 24393
+    comments: 54
+    blanks: 1717
+    files: 6
+  Json:
+    code: 22501
+    comments: 0
+    blanks: 0
+    files: 241
+  Css:
+    code: 4562
+    comments: 572
+    blanks: 730
+    files: 69
+  JavaScript:
+    code: 1277
+    comments: 151
+    blanks: 74
+    files: 14
+  Html:
+    code: 1030
+    comments: 4
+    blanks: 0
+    files: 71
+  Rust:
+    code: 670
+    comments: 7
+    blanks: 46
+    files: 1
+  ForgeConfig:
+    code: 188
+    comments: 0
+    blanks: 0
+    files: 9
+  Sh:
+    code: 122
+    comments: 14
+    blanks: 12
+    files: 1
+  Dockerfile:
+    code: 58
+    comments: 85
+    blanks: 16
+    files: 3
+  Svg:
+    code: 47
+    comments: 8
+    blanks: 4
+    files: 7
+  Vue:
+    code: 29
+    comments: 0
+    blanks: 3
+    files: 1
+  Toml:
+    code: 19
+    comments: 0
+    blanks: 3
+    files: 2
+  Xml:
+    code: 6
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 48901
+    blanks: 18347
+    files: 269
+  Text:
+    code: 0
+    comments: 733
+    blanks: 160
+    files: 15
+total:
+  code: 695152
+  comments: 147925
+  blanks: 83687
+  files: 3141
+---
+
+---

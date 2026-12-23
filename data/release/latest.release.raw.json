@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/cloudflare/agents/releases/486682341",
-  "assets_url": "https://api.github.com/repos/cloudflare/agents/releases/486682341/assets",
-  "upload_url": "https://uploads.github.com/repos/cloudflare/agents/releases/486682341/assets{?name,label}",
-  "html_url": "https://github.com/cloudflare/agents/releases/tag/%40cloudflare/codemode%400.5.10",
-  "id": 486682341,
+  "url": "https://api.github.com/repos/cloudflare/agents/releases/493218018",
+  "assets_url": "https://api.github.com/repos/cloudflare/agents/releases/493218018/assets",
+  "upload_url": "https://uploads.github.com/repos/cloudflare/agents/releases/493218018/assets{?name,label}",
+  "html_url": "https://github.com/cloudflare/agents/releases/tag/agents%400.38.1",
+  "id": 493218018,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDONxkjBM4dAi7l",
-  "tag_name": "@cloudflare/codemode@0.5.10",
+  "node_id": "RE_kwDONxkjBM4dZeji",
+  "tag_name": "agents@0.38.1",
   "target_commitish": "main",
-  "name": "@cloudflare/codemode@0.5.10",
+  "name": "agents@0.38.1",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-17T16:33:47Z",
-  "updated_at": "2026-12-17T16:33:52Z",
-  "published_at": "2026-12-17T16:33:52Z",
+  "created_at": "2026-12-22T17:05:12Z",
+  "updated_at": "2026-12-22T17:05:15Z",
+  "published_at": "2026-12-22T17:05:15Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/cloudflare/agents/tarball/@cloudflare/codemode@0.5.10",
-  "zipball_url": "https://api.github.com/repos/cloudflare/agents/zipball/@cloudflare/codemode@0.5.10",
-  "body": "### Patch Changes\n\n-   [#4093](https://github.com/cloudflare/agents/pull/4093) [`b3a375a`](https://github.com/cloudflare/agents/commit/b3a375ab6553e0c2e4fbb05027bafc57e0518d70) Thanks [@github-actions](https://github.com/apps/github-actions)! - Fix `DynamicWorkerExecutor` failing on the first call to a provider named `result`.\n"
+  "tarball_url": "https://api.github.com/repos/cloudflare/agents/tarball/agents@0.38.1",
+  "zipball_url": "https://api.github.com/repos/cloudflare/agents/zipball/agents@0.38.1",
+  "body": "### Patch Changes\n\n-   [#4139](https://github.com/cloudflare/agents/pull/4139) [`4b8e9df`](https://github.com/cloudflare/agents/commit/4b8e9dff7357f40879674e0696b1f67ce26d140b) Thanks [@msmps](https://github.com/msmps)! - `execute_tool` spans describe the MCP call a tool makes: the server, client, outcome and response size. Their `gen_ai.tool.type` is now `extension`, not `function`. With the AI SDK and Think, `error.type` is now `tool_error` for a `getAITools()` tool's `isError` result and the JSON-RPC code for a JSON-RPC error; other failures still record the error's class. `piTracing()` gains `identifyTool` to name and type tool calls, and `state` to keep its answers across restarts. See [Observability](https://developers.cloudflare.com/agents/api-reference/observability/).\n"
 }
