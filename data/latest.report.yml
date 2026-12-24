@@ -2,131 +2,131 @@ about:
   description: "Build and deploy AI Agents on Cloudflare "
   license: MIT
   homepage: https://developers.cloudflare.com/agents/
-  head: 5583b79
+  head: 198b3a8
   archived: false
   latestVersion: "agents@0.38.1"
   latestRelease: "agents@0.38.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-23T07:11:15Z
+  collectedAt: 2026-12-24T06:49:00Z
 timeline:
   created: 2025-01-29
-  lastCommit: 2026-12-22
+  lastCommit: 2026-12-24
   lastVersion: 2026-12-22
   lastRelease: 2026-12-22
   lastPrerelease: 
 popularity:
-  star: 6310
-  watcher: 33
-  fork: 924
+  star: 6312
+  watcher: 32
+  fork: 925
   release: 457
-  contributor: 170
-  pullRequest: 2976
-  issue: 1022
+  contributor: 171
+  pullRequest: 2991
+  issue: 1025
 language:
-  TypeScript: 22820468
+  TypeScript: 22785208
   TLA: 77075
   JavaScript: 36129
-  CSS: 34139
+  CSS: 21622
   Astro: 10908
   Dockerfile: 5576
   Shell: 4385
-  HTML: 3773
-totalBytes: 22992453
+  HTML: 2130
+totalBytes: 22943033
 recent:
   last30d:
-    since: 2026-11-23
+    since: 2026-11-24
     release: 30
-    mergedPR: 835
-    openPR: 11
-    closedIssue: 57
-    openIssue: 31
-    commit: 645
+    mergedPR: 809
+    openPR: 13
+    closedIssue: 62
+    openIssue: 26
+    commit: 658
   last60d:
-    since: 2026-10-24
+    since: 2026-10-25
     release: 39
-    mergedPR: 1044
-    openPR: 15
-    closedIssue: 133
-    openIssue: 50
-    commit: 1025
+    mergedPR: 1057
+    openPR: 16
+    closedIssue: 139
+    openIssue: 42
+    commit: 1038
   last90d:
-    since: 2026-09-24
+    since: 2026-09-25
     release: 59
-    mergedPR: 1221
+    mergedPR: 1228
     openPR: 22
-    closedIssue: 172
-    openIssue: 95
-    commit: 1223
+    closedIssue: 179
+    openIssue: 90
+    commit: 1236
   last180d:
-    since: 2026-06-26
+    since: 2026-06-27
     release: 100
-    mergedPR: 1446
-    openPR: 33
-    closedIssue: 328
-    openIssue: 128
-    commit: 1436
+    mergedPR: 1455
+    openPR: 34
+    closedIssue: 335
+    openIssue: 123
+    commit: 1449
   last360d:
-    since: 2025-12-28
+    since: 2025-12-29
     release: 100
-    mergedPR: 2017
-    openPR: 36
-    closedIssue: 645
-    openIssue: 170
-    commit: 2169
+    mergedPR: 2023
+    openPR: 37
+    closedIssue: 652
+    openIssue: 165
+    commit: 2182
   last720d:
-    since: 2025-01-02
+    since: 2025-01-03
     release: 100
-    mergedPR: 2472
-    openPR: 36
-    closedIssue: 850
-    openIssue: 172
-    commit: 2834
+    mergedPR: 2485
+    openPR: 37
+    closedIssue: 858
+    openIssue: 167
+    commit: 2847
 total:
   release: 457
-  mergedPR: 2472
-  openPR: 36
-  closedIssue: 850
-  openIssue: 172
-  commit: 2834
+  mergedPR: 2485
+  openPR: 37
+  closedIssue: 858
+  openIssue: 167
+  commit: 2847
 ---
 path: /home/runner/.x-repo/github.com/cloudflare/agents
-collectedAt: 2026-12-23T07:11:29Z
+collectedAt: 2026-12-24T06:49:17Z
 loc:
   TypeScript:
-    code: 555325
-    comments: 92470
-    blanks: 55508
-    files: 2234
+    code: 556062
+    comments: 92540
+    blanks: 55540
+    files: 2222
   Tsx:
-    code: 74195
-    comments: 3902
-    blanks: 5840
-    files: 197
+    code: 72169
+    comments: 3817
+    blanks: 5679
+    files: 191
   Yaml:
-    code: 24393
-    comments: 54
-    blanks: 1717
+    code: 24367
+    comments: 55
+    blanks: 1713
     files: 6
   Json:
-    code: 22501
+    code: 21980
     comments: 0
     blanks: 0
-    files: 241
+    files: 232
   Css:
-    code: 4562
-    comments: 572
-    blanks: 730
-    files: 69
+    code: 3823
+    comments: 433
+    blanks: 561
+    files: 67
   JavaScript:
     code: 1277
     comments: 151
     blanks: 74
     files: 14
   Html:
-    code: 1030
+    code: 976
     comments: 4
     blanks: 0
-    files: 71
+    files: 67
   Rust:
     code: 670
     comments: 7
@@ -169,19 +169,19 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 48901
-    blanks: 18347
-    files: 269
+    comments: 48432
+    blanks: 18295
+    files: 266
   Text:
     code: 0
-    comments: 733
-    blanks: 160
-    files: 15
+    comments: 470
+    blanks: 124
+    files: 10
 total:
-  code: 695152
-  comments: 147925
-  blanks: 83687
-  files: 3141
+  code: 693082
+  comments: 147085
+  blanks: 83336
+  files: 3100
 ---
 
 ---
