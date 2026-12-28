@@ -7,7 +7,7 @@ about:
   latestVersion: "agents@0.38.1"
   latestRelease: "agents@0.38.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-27T06:45:14Z
+  collectedAt: 2026-12-28T07:34:47Z
 timeline:
   created: 2025-01-29
   lastCommit: 2026-12-24
@@ -15,8 +15,8 @@ timeline:
   lastRelease: 2026-12-22
   lastPrerelease: 
 popularity:
-  star: 6335
-  watcher: 32
+  star: 6341
+  watcher: 33
   fork: 926
   release: 457
   contributor: 171
@@ -34,47 +34,47 @@ language:
 totalBytes: 22963896
 recent:
   last30d:
-    since: 2026-11-27
+    since: 2026-11-28
     release: 29
-    mergedPR: 519
+    mergedPR: 517
     openPR: 11
-    closedIssue: 55
+    closedIssue: 54
     openIssue: 25
-    commit: 669
+    commit: 187
   last60d:
-    since: 2026-10-28
+    since: 2026-10-29
     release: 37
-    mergedPR: 1044
-    openPR: 13
-    closedIssue: 131
-    openIssue: 36
-    commit: 1049
+    mergedPR: 1036
+    openPR: 12
+    closedIssue: 129
+    openIssue: 34
+    commit: 1026
   last90d:
-    since: 2026-09-28
+    since: 2026-09-29
     release: 59
-    mergedPR: 1217
+    mergedPR: 1211
     openPR: 20
     closedIssue: 178
     openIssue: 90
-    commit: 1247
+    commit: 1177
   last180d:
-    since: 2026-06-30
+    since: 2026-07-01
     release: 100
     mergedPR: 1456
     openPR: 32
-    closedIssue: 330
+    closedIssue: 327
     openIssue: 122
-    commit: 1460
+    commit: 1451
   last360d:
-    since: 2026-01-01
+    since: 2026-01-02
     release: 100
     mergedPR: 2033
     openPR: 35
     closedIssue: 654
     openIssue: 166
-    commit: 2193
+    commit: 2191
   last720d:
-    since: 2025-01-06
+    since: 2025-01-07
     release: 100
     mergedPR: 2496
     openPR: 35
@@ -90,7 +90,7 @@ total:
   commit: 2858
 ---
 path: /home/runner/.x-repo/github.com/cloudflare/agents
-collectedAt: 2026-12-27T06:45:28Z
+collectedAt: 2026-12-28T07:35:03Z
 loc:
   TypeScript:
     code: 546611
