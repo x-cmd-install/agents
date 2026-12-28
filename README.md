@@ -37,7 +37,7 @@ Total: **671,839** lines of code across **2731** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,335 · **Forks**: 926 · **Open issues**: 1,028 · **Contributors**: 171
+- **Stars**: 6,341 · **Forks**: 926 · **Open issues**: 1,028 · **Contributors**: 171
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **671,839** lines of code across **2731** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 29 | 519 | 11 | 55 | 25 | 669 |
-| last60d | 2026-10-28 | 37 | 1044 | 13 | 131 | 36 | 1049 |
-| 90d | 2026-09-28 | 59 | 1217 | 20 | 178 | 90 | 1247 |
-| last180d | 2026-06-30 | 100 | 1456 | 32 | 330 | 122 | 1460 |
-| 360d | 2026-01-01 | 100 | 2033 | 35 | 654 | 166 | 2193 |
-| last720d | 2025-01-06 | 100 | 2496 | 35 | 860 | 168 | 2858 |
+| 30d | 2026-11-28 | 29 | 517 | 11 | 54 | 25 | 187 |
+| last60d | 2026-10-29 | 37 | 1036 | 12 | 129 | 34 | 1026 |
+| 90d | 2026-09-29 | 59 | 1211 | 20 | 178 | 90 | 1177 |
+| last180d | 2026-07-01 | 100 | 1456 | 32 | 327 | 122 | 1451 |
+| 360d | 2026-01-02 | 100 | 2033 | 35 | 654 | 166 | 2191 |
+| last720d | 2025-01-07 | 100 | 2496 | 35 | 860 | 168 | 2858 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for agents lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:45:34Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:35:09Z._
