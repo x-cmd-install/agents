@@ -7,7 +7,7 @@ about:
   latestVersion: "agents@0.38.1"
   latestRelease: "agents@0.38.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-28T07:34:47Z
+  collectedAt: 2026-12-29T08:12:04Z
 timeline:
   created: 2025-01-29
   lastCommit: 2026-12-24
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-12-22
   lastPrerelease: 
 popularity:
-  star: 6341
-  watcher: 33
-  fork: 926
+  star: 6346
+  watcher: 34
+  fork: 928
   release: 457
   contributor: 171
-  pullRequest: 3000
-  issue: 1028
+  pullRequest: 3001
+  issue: 1029
 language:
   TypeScript: 22806829
   TLA: 77075
@@ -34,63 +34,63 @@ language:
 totalBytes: 22963896
 recent:
   last30d:
-    since: 2026-11-28
+    since: 2026-11-29
     release: 29
-    mergedPR: 517
-    openPR: 11
-    closedIssue: 54
-    openIssue: 25
-    commit: 187
-  last60d:
-    since: 2026-10-29
-    release: 37
-    mergedPR: 1036
+    mergedPR: 516
     openPR: 12
+    closedIssue: 55
+    openIssue: 25
+    commit: 0
+  last60d:
+    since: 2026-10-30
+    release: 34
+    mergedPR: 1033
+    openPR: 13
     closedIssue: 129
     openIssue: 34
-    commit: 1026
+    commit: 0
   last90d:
-    since: 2026-09-29
+    since: 2026-09-30
     release: 59
-    mergedPR: 1211
-    openPR: 20
+    mergedPR: 1209
+    openPR: 19
     closedIssue: 178
-    openIssue: 90
-    commit: 1177
+    openIssue: 89
+    commit: 0
   last180d:
-    since: 2026-07-01
+    since: 2026-07-02
     release: 100
-    mergedPR: 1456
-    openPR: 32
-    closedIssue: 327
-    openIssue: 122
-    commit: 1451
+    mergedPR: 1454
+    openPR: 33
+    closedIssue: 322
+    openIssue: 119
+    commit: 0
   last360d:
-    since: 2026-01-02
+    since: 2026-01-03
     release: 100
     mergedPR: 2033
-    openPR: 35
-    closedIssue: 654
+    openPR: 36
+    closedIssue: 655
     openIssue: 166
-    commit: 2191
+    commit: 0
   last720d:
-    since: 2025-01-07
+    since: 2025-01-08
     release: 100
     mergedPR: 2496
-    openPR: 35
-    closedIssue: 860
+    openPR: 36
+    closedIssue: 861
     openIssue: 168
     commit: 2858
 total:
   release: 457
   mergedPR: 2496
-  openPR: 35
-  closedIssue: 860
+  openPR: 36
+  closedIssue: 861
   openIssue: 168
   commit: 2858
 ---
 path: /home/runner/.x-repo/github.com/cloudflare/agents
-collectedAt: 2026-12-28T07:35:03Z
+collectedAt: 2026-12-29T08:12:18Z
 loc:
   TypeScript:
     code: 546611
