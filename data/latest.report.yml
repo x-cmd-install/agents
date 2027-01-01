@@ -2,25 +2,25 @@ about:
   description: "Build and deploy AI Agents on Cloudflare "
   license: MIT
   homepage: https://developers.cloudflare.com/agents/
-  head: d7f3982
+  head: fbd9085
   archived: false
   latestVersion: "@cloudflare/ai-chat@0.13.1"
   latestRelease: "@cloudflare/ai-chat@0.13.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-31T07:36:38Z
+  collectedAt: 2027-01-01T08:00:06Z
 timeline:
   created: 2025-01-29
-  lastCommit: 2026-12-30
+  lastCommit: 2026-12-31
   lastVersion: 2026-12-30
   lastRelease: 2026-12-30
   lastPrerelease: 
 popularity:
-  star: 6357
-  watcher: 35
-  fork: 934
+  star: 6360
+  watcher: 36
+  fork: 937
   release: 466
   contributor: 172
-  pullRequest: 3024
+  pullRequest: 3028
   issue: 1035
 language:
   TypeScript: 22840312
@@ -34,63 +34,63 @@ language:
 totalBytes: 22985899
 recent:
   last30d:
-    since: 2026-12-01
+    since: 2026-12-02
     release: 38
-    mergedPR: 514
-    openPR: 2
-    closedIssue: 52
-    openIssue: 30
-    commit: 216
+    mergedPR: 434
+    openPR: 3
+    closedIssue: 46
+    openIssue: 24
+    commit: 219
   last60d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 43
-    mergedPR: 1061
+    mergedPR: 1057
     openPR: 6
-    closedIssue: 127
-    openIssue: 41
-    commit: 1055
+    closedIssue: 122
+    openIssue: 40
+    commit: 1058
   last90d:
-    since: 2026-10-02
-    release: 68
-    mergedPR: 1209
+    since: 2026-10-03
+    release: 62
+    mergedPR: 1212
     openPR: 11
-    closedIssue: 173
-    openIssue: 92
-    commit: 1206
+    closedIssue: 170
+    openIssue: 91
+    commit: 1209
   last180d:
-    since: 2026-07-04
+    since: 2026-07-05
     release: 100
-    mergedPR: 1481
+    mergedPR: 1484
     openPR: 26
-    closedIssue: 315
+    closedIssue: 310
     openIssue: 126
-    commit: 1480
+    commit: 1483
   last360d:
-    since: 2026-01-05
+    since: 2026-01-06
     release: 100
-    mergedPR: 2062
+    mergedPR: 2063
     openPR: 29
-    closedIssue: 653
+    closedIssue: 651
     openIssue: 173
-    commit: 2220
+    commit: 2223
   last720d:
-    since: 2025-01-10
+    since: 2025-01-11
     release: 100
-    mergedPR: 2525
+    mergedPR: 2528
     openPR: 29
     closedIssue: 860
     openIssue: 175
-    commit: 2887
+    commit: 2890
 total:
   release: 466
-  mergedPR: 2525
+  mergedPR: 2528
   openPR: 29
   closedIssue: 860
   openIssue: 175
-  commit: 2887
+  commit: 2890
 ---
 path: /home/runner/.x-repo/github.com/cloudflare/agents
-collectedAt: 2026-12-31T07:36:53Z
+collectedAt: 2027-01-01T08:00:23Z
 loc:
   TypeScript:
     code: 544586
@@ -103,7 +103,7 @@ loc:
     blanks: 5439
     files: 178
   Yaml:
-    code: 24136
+    code: 24314
     comments: 59
     blanks: 1665
     files: 6
@@ -178,7 +178,7 @@ loc:
     blanks: 124
     files: 10
 total:
-  code: 676631
+  code: 676809
   comments: 136868
   blanks: 81766
   files: 3027

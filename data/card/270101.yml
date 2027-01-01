@@ -1,0 +1,187 @@
+about:
+  description: "Build and deploy AI Agents on Cloudflare "
+  license: MIT
+  homepage: https://developers.cloudflare.com/agents/
+  head: fbd9085
+  archived: false
+  latestVersion: "@cloudflare/ai-chat@0.13.1"
+  latestRelease: "@cloudflare/ai-chat@0.13.1"
+  latestPrerelease: ""
+  collectedAt: 2027-01-01T08:00:06Z
+timeline:
+  created: 2025-01-29
+  lastCommit: 2026-12-31
+  lastVersion: 2026-12-30
+  lastRelease: 2026-12-30
+  lastPrerelease: 
+popularity:
+  star: 6360
+  watcher: 36
+  fork: 937
+  release: 466
+  contributor: 172
+  pullRequest: 3028
+  issue: 1035
+language:
+  TypeScript: 22840312
+  TLA: 77075
+  JavaScript: 36131
+  Astro: 10940
+  CSS: 10570
+  Dockerfile: 5576
+  Shell: 4383
+  HTML: 912
+totalBytes: 22985899
+recent:
+  last30d:
+    since: 2026-12-02
+    release: 38
+    mergedPR: 434
+    openPR: 3
+    closedIssue: 46
+    openIssue: 24
+    commit: 219
+  last60d:
+    since: 2026-11-02
+    release: 43
+    mergedPR: 1057
+    openPR: 6
+    closedIssue: 122
+    openIssue: 40
+    commit: 1058
+  last90d:
+    since: 2026-10-03
+    release: 62
+    mergedPR: 1212
+    openPR: 11
+    closedIssue: 170
+    openIssue: 91
+    commit: 1209
+  last180d:
+    since: 2026-07-05
+    release: 100
+    mergedPR: 1484
+    openPR: 26
+    closedIssue: 310
+    openIssue: 126
+    commit: 1483
+  last360d:
+    since: 2026-01-06
+    release: 100
+    mergedPR: 2063
+    openPR: 29
+    closedIssue: 651
+    openIssue: 173
+    commit: 2223
+  last720d:
+    since: 2025-01-11
+    release: 100
+    mergedPR: 2528
+    openPR: 29
+    closedIssue: 860
+    openIssue: 175
+    commit: 2890
+total:
+  release: 466
+  mergedPR: 2528
+  openPR: 29
+  closedIssue: 860
+  openIssue: 175
+  commit: 2890
+---
+path: /home/runner/.x-repo/github.com/cloudflare/agents
+collectedAt: 2027-01-01T08:00:23Z
+loc:
+  TypeScript:
+    code: 544586
+    comments: 84880
+    blanks: 55185
+    files: 2210
+  Tsx:
+    code: 68914
+    comments: 3746
+    blanks: 5439
+    files: 178
+  Yaml:
+    code: 24314
+    comments: 59
+    blanks: 1665
+    files: 6
+  Json:
+    code: 21708
+    comments: 0
+    blanks: 0
+    files: 225
+  Css:
+    code: 3061
+    comments: 272
+    blanks: 401
+    files: 58
+  JavaScript:
+    code: 1279
+    comments: 151
+    blanks: 74
+    files: 14
+  Html:
+    code: 839
+    comments: 4
+    blanks: 0
+    files: 57
+  Rust:
+    code: 670
+    comments: 7
+    blanks: 46
+    files: 1
+  ForgeConfig:
+    code: 188
+    comments: 0
+    blanks: 0
+    files: 9
+  Sh:
+    code: 124
+    comments: 14
+    blanks: 12
+    files: 1
+  Dockerfile:
+    code: 58
+    comments: 85
+    blanks: 16
+    files: 3
+  Svg:
+    code: 37
+    comments: 8
+    blanks: 4
+    files: 3
+  Vue:
+    code: 29
+    comments: 0
+    blanks: 3
+    files: 1
+  Toml:
+    code: 19
+    comments: 0
+    blanks: 3
+    files: 2
+  Xml:
+    code: 6
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 46127
+    blanks: 17563
+    files: 248
+  Text:
+    code: 0
+    comments: 470
+    blanks: 124
+    files: 10
+total:
+  code: 676809
+  comments: 136868
+  blanks: 81766
+  files: 3027
+---
+
+---
