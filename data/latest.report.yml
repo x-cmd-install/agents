@@ -7,7 +7,7 @@ about:
   latestVersion: "@cloudflare/ai-chat@0.13.1"
   latestRelease: "@cloudflare/ai-chat@0.13.1"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T08:00:06Z
+  collectedAt: 2027-01-02T07:16:41Z
 timeline:
   created: 2025-01-29
   lastCommit: 2026-12-31
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 2026-12-30
   lastPrerelease: 
 popularity:
-  star: 6360
+  star: 6362
   watcher: 36
-  fork: 937
+  fork: 939
   release: 466
   contributor: 172
   pullRequest: 3028
@@ -34,47 +34,47 @@ language:
 totalBytes: 22985899
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 38
-    mergedPR: 434
+    mergedPR: 206
     openPR: 3
-    closedIssue: 46
+    closedIssue: 45
     openIssue: 24
     commit: 219
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 43
-    mergedPR: 1057
+    mergedPR: 1053
     openPR: 6
-    closedIssue: 122
-    openIssue: 40
+    closedIssue: 120
+    openIssue: 38
     commit: 1058
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 62
-    mergedPR: 1212
+    mergedPR: 1207
     openPR: 11
-    closedIssue: 170
-    openIssue: 91
+    closedIssue: 169
+    openIssue: 89
     commit: 1209
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 100
-    mergedPR: 1484
+    mergedPR: 1481
     openPR: 26
-    closedIssue: 310
+    closedIssue: 309
     openIssue: 126
     commit: 1483
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 100
-    mergedPR: 2063
+    mergedPR: 2062
     openPR: 29
     closedIssue: 651
     openIssue: 173
     commit: 2223
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
     mergedPR: 2528
     openPR: 29
@@ -90,7 +90,7 @@ total:
   commit: 2890
 ---
 path: /home/runner/.x-repo/github.com/cloudflare/agents
-collectedAt: 2027-01-01T08:00:23Z
+collectedAt: 2027-01-02T07:16:55Z
 loc:
   TypeScript:
     code: 544586
